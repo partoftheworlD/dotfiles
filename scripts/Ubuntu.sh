@@ -21,7 +21,7 @@ apt_packages=(
   gnome-shell-extensions unzip ripgrep apt-file dnscrypt-proxy
   gnome-software-plugin-deb gnome-software-plugin-fwupd gnome-software-plugin-flatpak
   tmux btop git curl neovim gamescope lutris steam-installer qbittorrent vlc
-  ubuntu-restricted-extras gnome-tweaks tldr-py blanket printer-driver-splix jq
+  ubuntu-restricted-extras gnome-tweaks tealdeer blanket printer-driver-splix jq
   plasma-workspace-wallpapers
 )
 

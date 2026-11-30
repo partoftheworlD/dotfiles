@@ -40,7 +40,7 @@ pacman_packages:
   - snapper
   - spotify-launcher
   - steam
-  - tldr
+  - tealdeer
   - tmux
   - ttf-jetbrains-mono-nerd
   - ttf-ubuntu-font-family

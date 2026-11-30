@@ -36,7 +36,7 @@ apt_packages:
   - snapper
   - software-properties-common
   - steam-installer
-  - tldr-py
+  - tealdeer
   - tmux
   - ubuntu-restricted-extras
   - unzip

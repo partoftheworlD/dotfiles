@@ -24,7 +24,7 @@ pacman_packages=(
   fwupd git base-devel tmux btop vlc gst-plugin-pipewire duperemove neovim
   mtr bluez wireplumber pipewire-pulse plasma-workspace-wallpapers gnome-backgrounds
   snapper inotify-tools blanket grub-btrfs fish whois adobe-source-serif-fonts
-  spotify-launcher tuned tuned-ppd obsidian pacman-contrib tldr
+  spotify-launcher tuned tuned-ppd obsidian pacman-contrib tealdeer
   ttf-jetbrains-mono-nerd inter-font ripgrep 7zip openssh wl-clipboard gamescope lutris lib32-gnutls umu-launcher steam less jq vulkan-radeon
 	lib32-vulkan-radeon lib32-vulkan-mesa-layers bind ttf-liberation man ufw
 )
