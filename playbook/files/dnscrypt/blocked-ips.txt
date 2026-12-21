@@ -17,6 +17,3 @@
 fe80:53:*          # IPv6 prefix example
 10.0.0.0/8         # CIDR network mask
 fe80::/10          # IPv6 CIDR network mask
-87.245.216.0/24
-185.126.255.0/24
-45.150.243.0/24

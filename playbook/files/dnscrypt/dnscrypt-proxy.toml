@@ -28,16 +28,24 @@
 ## Remove the leading # first to enable this; lines starting with # are ignored.
 
 server_names = [
+  # 'cloudflare-security',
   'cloudflare',
-  'comss.one',
-  'dnscry.pt-doh-moscow-ipv4',
-  'dnscry.pt-moscow-ipv4',
-  'google',
+  # 'comss.one',
+  # 'dnscry.pt-doh-dusseldorf-ipv4',
+  'dnscry.pt-doh-nuremberg-ipv4',
+  'dnscry.pt-frankfurt-ipv4',
+  'dnscry.pt-frankfurt02-ipv4',
+  # 'dnscry.pt-nuremberg-ipv4',
+  'dnscry.pt-prague-ipv4',
+  'dnsforge.de-nofilter',
   'quad9-dnscrypt-ip4-nofilter-ecs-pri',
+  'quad9-doh-ip4-port443-nofilter-pri',
   'quad9-dnscrypt-ip4-nofilter-pri',
   'quad9-doh-ip4-port443-nofilter-ecs-pri',
-  'quad9-doh-ip4-port443-nofilter-pri',
-  'yandex'
+  # 'google',
+  # 'nextdns',
+  'nic.cz',
+  # 'yandex'
 ]
 
 
@@ -48,15 +56,12 @@ server_names = [
 ## To listen to all IPv4 addresses, use `listen_addresses = ['0.0.0.0:53']`
 ## To listen to all IPv4+IPv6 addresses, use `listen_addresses = ['[::]:53']`
 
-# Empty listen_addresses to use systemd socket activation 
-# Ubuntu: 127.0.2.1
-# Arch: 127.0.0.1
 listen_addresses = []
 
 
 ## Maximum number of simultaneous client connections to accept
 
-max_clients = 250
+max_clients = 1000
 
 
 ## Switch to a different system user after listening sockets have been created.
@@ -179,7 +184,7 @@ keepalive = 30
 ## Multiple networks can be listed; they will be randomly chosen.
 ## These networks don't have to match your actual networks.
 
-# edns_client_subnet = ['0.0.0.0/0', '2001:db8::/32']
+# edns_client_subnet = ['85.1.0.0/16']
 
 
 ## Response for blocked queries. Options are `refused`, `hinfo` (default) or
@@ -204,7 +209,7 @@ keepalive = 30
 ## 'random': Randomly choose from all servers.
 ## The response quality still depends on the server itself.
 
-lb_strategy = 'p2'
+lb_strategy = 'wp2'
 
 ## Set to `true` to constantly try to estimate the latency of all the resolvers
 ## and adjust the load-balancing parameters accordingly, or to `false` to disable.
@@ -575,7 +580,7 @@ cache_neg_max_ttl = 600
 ## Path to the query log file (absolute, or relative to the same directory as the config file)
 ## Can be set to /dev/stdout in order to log to the standard output.
 
-# file = '/dev/stdout'
+file = 'query.log'
 
 
 ## Query log format (currently supported: tsv and ltsv)
@@ -796,7 +801,7 @@ urls = [
   'https://download.dnscrypt.info/resolvers-list/v3/public-resolvers.md',
   'https://cdn.jsdelivr.net/gh/DNSCrypt/dnscrypt-resolvers@master/v3/public-resolvers.md',
 ]
-cache_file = 'public-resolvers.md'
+cache_file = '/tmp/public-resolvers.md'
 minisign_key = 'RWQf6LRCGA9i53mlYecO4IzT51TGPpvWucNSCh1CBM0QTaLn73Y7GFO3'
 refresh_delay = 73
 prefix = ''
@@ -809,7 +814,7 @@ urls = [
   'https://download.dnscrypt.info/resolvers-list/v3/relays.md',
   'https://cdn.jsdelivr.net/gh/DNSCrypt/dnscrypt-resolvers@master/v3/relays.md',
 ]
-cache_file = 'relays.md'
+cache_file = '/tmp/relays.md'
 minisign_key = 'RWQf6LRCGA9i53mlYecO4IzT51TGPpvWucNSCh1CBM0QTaLn73Y7GFO3'
 refresh_delay = 73
 prefix = ''

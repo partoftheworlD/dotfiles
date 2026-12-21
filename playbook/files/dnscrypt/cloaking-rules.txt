@@ -38,3 +38,12 @@ localhost                ::1
 
 # example.com           192.168.100.1
 # my.example.com        192.168.100.1
+
+# www.instagram.com 57.144.162.34
+# instagram.com 57.144.162.34
+# scontent-arn2-1.cdninstagram.com 57.144.16.192
+# static.cdninstagram.com 57.144.248.192
+i.ytimg.com 142.251.145.130
+i9.ytimg.com 142.251.145.130
+# yt3.ggpht.com 142.251.155.13
+# sponsor.ajay.app 104.21.44.169
